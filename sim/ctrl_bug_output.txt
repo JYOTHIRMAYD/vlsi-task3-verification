@@ -1,0 +1,15 @@
+VCD info: dumpfile waves/ctrl.vcd opened for output.
+ERROR: assertions/counter_assertions.sv:11: [OVERFLOW] counter did not wrap to 0
+       Time: 185000  Scope: ctrl_tb.a_cnt
+ERROR: assertions/counter_assertions.sv:11: [OVERFLOW] counter did not wrap to 0
+       Time: 315000  Scope: ctrl_tb.a_cnt
+ERROR: assertions/counter_assertions.sv:11: [OVERFLOW] counter did not wrap to 0
+       Time: 475000  Scope: ctrl_tb.a_cnt
+ERROR: assertions/counter_assertions.sv:11: [OVERFLOW] counter did not wrap to 0
+       Time: 675000  Scope: ctrl_tb.a_cnt
+ERROR: assertions/counter_assertions.sv:11: [OVERFLOW] counter did not wrap to 0
+       Time: 805000  Scope: ctrl_tb.a_cnt
+ERROR: assertions/counter_assertions.sv:11: [OVERFLOW] counter did not wrap to 0
+       Time: 1015000  Scope: ctrl_tb.a_cnt
+ctrl_tb finished at 1050000
+tb/ctrl_tb.sv:26: $finish called at 1050000 (1ps)

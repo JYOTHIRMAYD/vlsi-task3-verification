@@ -1,0 +1,19 @@
+VCD info: dumpfile waves/rom.vcd opened for output.
+[PASS] addr=0 data=00
+[PASS] addr=1 data=11
+[PASS] addr=2 data=22
+[PASS] addr=3 data=33
+[PASS] addr=4 data=44
+[PASS] addr=5 data=55
+[PASS] addr=6 data=66
+[PASS] addr=7 data=77
+[PASS] addr=8 data=88
+[PASS] addr=9 data=99
+[PASS] addr=a data=aa
+[PASS] addr=b data=bb
+[PASS] addr=c data=cc
+[PASS] addr=d data=dd
+[PASS] addr=e data=ee
+[PASS] addr=f data=ff
+ROM: 16 passed, 0 failed
+tb/rom_tb.sv:14: $finish called at 80000 (1ps)

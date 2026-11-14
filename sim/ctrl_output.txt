@@ -1,0 +1,3 @@
+VCD info: dumpfile waves/ctrl.vcd opened for output.
+ctrl_tb finished at 1050000
+tb/ctrl_tb.sv:26: $finish called at 1050000 (1ps)
