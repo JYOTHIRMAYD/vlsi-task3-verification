@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="GX_BPa7yWfAZ8OJJVBFl">
+    <mxGraphModel dx="813" dy="592" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-1" parent="1" style="group;connectable=0;transparentBounds=1;groupPadding=20;childLayout=%5B%7B%22layout%22%3A%22elkLayered%22%2C%22config%22%3A%7B%22elk.spacing.nodeNode%22%3A%2230%22%2C%22elk.layered.spacing.nodeNodeBetweenLayers%22%3A%2230%22%2C%22elk.layered.layering.strategy%22%3A%22NETWORK_SIMPLEX%22%2C%22elk.direction%22%3A%22RIGHT%22%2C%22elk.edgeRouting%22%3A%22ORTHOGONAL%22%2C%22edgeStyle%22%3A%22orthogonalEdgeStyle%22%2C%22corners%22%3A%22rounded%22%2C%22resizeNodes%22%3Afalse%2C%22groupPadding%22%3A20%2C%22resizeLayoutRoot%22%3Atrue%2C%22extractIsolated%22%3Afalse%2C%22elk.layered.considerModelOrder.strategy%22%3A%22NODES_AND_EDGES%22%7D%7D%5D;editIcon=1;outlineEdit=edges;" value="" vertex="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-2" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="clk" vertex="1">
+          <mxGeometry height="30" width="80" x="70" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-3" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="16x8 RAM array (registered write and asynchronous read)" vertex="1">
+          <mxGeometry height="30" width="330" x="192" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-4" edge="1" parent="Ls51rfNAVhmQGjsee7mi-1" source="Ls51rfNAVhmQGjsee7mi-2" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.2;" target="Ls51rfNAVhmQGjsee7mi-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="166" y="55" />
+              <mxPoint x="166" y="109" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-5" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="we write enable" vertex="1">
+          <mxGeometry height="30" width="110" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-6" edge="1" parent="Ls51rfNAVhmQGjsee7mi-1" source="Ls51rfNAVhmQGjsee7mi-5" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.4;" target="Ls51rfNAVhmQGjsee7mi-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="171" y="115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-7" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="addr 4 bit" vertex="1">
+          <mxGeometry height="30" width="80" x="70" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-8" edge="1" parent="Ls51rfNAVhmQGjsee7mi-1" source="Ls51rfNAVhmQGjsee7mi-7" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.6;" target="Ls51rfNAVhmQGjsee7mi-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="166" y="175" />
+              <mxPoint x="166" y="121" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-9" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="din 8 bit" vertex="1">
+          <mxGeometry height="30" width="80" x="70" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-10" edge="1" parent="Ls51rfNAVhmQGjsee7mi-1" source="Ls51rfNAVhmQGjsee7mi-9" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.8;" target="Ls51rfNAVhmQGjsee7mi-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="176" y="235" />
+              <mxPoint x="176" y="127" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-11" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="dout 8 bit" vertex="1">
+          <mxGeometry height="30" width="80" x="552" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-12" edge="1" parent="Ls51rfNAVhmQGjsee7mi-1" source="Ls51rfNAVhmQGjsee7mi-3" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="Ls51rfNAVhmQGjsee7mi-11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="537" y="118" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-13" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="ROM addr 4 bit" vertex="1">
+          <mxGeometry height="30" width="100" x="50" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-14" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="ROM address decode" vertex="1">
+          <mxGeometry height="30" width="140" x="287" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-15" edge="1" parent="Ls51rfNAVhmQGjsee7mi-1" source="Ls51rfNAVhmQGjsee7mi-13" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="Ls51rfNAVhmQGjsee7mi-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="218.5" y="295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-16" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="16x8 ROM table" vertex="1">
+          <mxGeometry height="30" width="110" x="552" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-17" edge="1" parent="Ls51rfNAVhmQGjsee7mi-1" source="Ls51rfNAVhmQGjsee7mi-14" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="Ls51rfNAVhmQGjsee7mi-16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="489.5" y="295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-18" parent="Ls51rfNAVhmQGjsee7mi-1" style="whiteSpace=wrap;html=1;" value="ROM data 8 bit" vertex="1">
+          <mxGeometry height="30" width="100" x="692" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="Ls51rfNAVhmQGjsee7mi-19" edge="1" parent="Ls51rfNAVhmQGjsee7mi-1" source="Ls51rfNAVhmQGjsee7mi-16" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="Ls51rfNAVhmQGjsee7mi-18" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="677" y="295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
