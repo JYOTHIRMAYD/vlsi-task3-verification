@@ -47,5 +47,4 @@ Icarus does not support concurrent assertions, so the checks are immediate-style
 ## Documentation
 docs/Task3_Project_Documentation.pdf contains the verification plan, test case matrix, diagrams, waveform analysis and bug report.
 
-## Next
-Task 4: FPGA design flow, synthesis and static timing analysis. The ALU and memories feed the 32-bit RISC processor datapath.
+
